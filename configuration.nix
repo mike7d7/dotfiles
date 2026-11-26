@@ -71,11 +71,11 @@
     # Enable networking
     networkmanager = {
       enable = true;
+      wifi.powersave = true;
       plugins = with pkgs; [
         networkmanager-openvpn
       ];
     };
-    useDHCP = false;
   };
 
   # Set your time zone.
@@ -143,6 +143,7 @@
   ];
   fonts.fontDir.enable = true;
   services = {
+    resolved.enable = true;
     tuned = {
       enable = true;
       ppdSupport = true;
