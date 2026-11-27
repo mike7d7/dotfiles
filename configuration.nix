@@ -118,6 +118,9 @@
       "libvirtd"
       "podman"
       "kvm"
+      # Groups needed for ESP32 dev
+      "uucp"
+      "dialout"
     ];
     # packages = with pkgs; [ ];
   };
@@ -442,6 +445,8 @@
       53317
       12345
       8006
+      # needed for ESP32 dev
+      1883 # MQTT broker
     ];
     allowedUDPPorts = [
       631
