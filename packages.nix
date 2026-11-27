@@ -63,7 +63,6 @@ in {
       wl-mirror
       rsync
       gnupg
-      pinentry-tty
       graphite-cursors
       kdePackages.dolphin
       kdePackages.qtsvg
