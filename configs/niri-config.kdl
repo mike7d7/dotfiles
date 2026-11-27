@@ -52,6 +52,12 @@ layout {
     background-color "transparent"
 }
 
+overview {
+    workspace-shadow {
+        off
+    }
+}
+
 spawn-at-startup "bluetoothctl" "power" "off"
 spawn-at-startup "dbus-update-activation-environment" "WAYLAND_DISPLAY" "XDG_CURRENT_DESKTOP=niri" "DISPLAY"
 spawn-at-startup "ashell"
@@ -188,6 +194,10 @@ layer-rule {
     background-effect {
         blur true
     }
+}
+layer-rule {
+    match namespace="^sweetbg$"
+    place-within-backdrop true
 }
 
 binds {
