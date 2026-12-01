@@ -37,6 +37,19 @@
      touch $link/.unpacked
     fi
   '';
+  RStudio-with-my-packages = pkgs.rstudioWrapper.override {
+    packages = with pkgs.rPackages; [
+      ggplot2
+      dplyr
+      fda
+      lhs
+      tidyr
+      zoo
+      DiceKriging
+      DiceOptim
+      foreach
+    ];
+  };
 in {
   packages = [
     # pkgs.texlive.combined.scheme-full
@@ -44,6 +57,7 @@ in {
     rebuild-local-cache-script
     backup-script
     firefox-sync
+    # RStudio-with-my-packages
   ];
   inherit firefox-sync;
 }
