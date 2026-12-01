@@ -93,7 +93,6 @@ in {
       restic
       # rpcs3
 
-      winboat
 
       ashell
       kickoff
