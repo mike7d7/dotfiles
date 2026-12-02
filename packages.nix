@@ -45,7 +45,7 @@ in {
       ludusavi
       osu-lazer-bin
       keepassxc
-      nvtopPackages.full
+      nvtop
       nomacs
       wl-clipboard
       xeyes
