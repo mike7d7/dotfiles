@@ -9,6 +9,7 @@ in {
   nixpkgs.overlays = [
     (final: prev: {
       ouch = prev.ouch.override {enableUnfree = true;};
+      osu = prev.osu-lazer-bin.override {nativeWayland = true;};
       kickoff = prev.kickoff.overrideAttrs (prev: rec {
         version = "unstable-2026-10-24";
 
@@ -43,7 +44,7 @@ in {
       htop
       pwvucontrol
       ludusavi
-      osu-lazer-bin
+      osu
       keepassxc
       nvtop
       nomacs
@@ -92,7 +93,6 @@ in {
       rclone
       restic
       # rpcs3
-
 
       ashell
       kickoff
