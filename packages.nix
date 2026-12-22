@@ -101,6 +101,7 @@ in {
       inputs.sweetbg.packages.x86_64-linux.sweetbg
       inputs.matuwall.packages.x86_64-linux.matuwall
       inputs.kickoff-dot.packages.x86_64-linux.default
+      inputs.lumine-capture.packages.x86_64-linux.default
     ]
     ++ custom-packages.packages;
   systemd.user.services.firefox-profile-memory-cache = {

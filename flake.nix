@@ -35,6 +35,10 @@
       url = "git+https://codeberg.org/GuillotineMelody/nervboot";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    lumine-capture = {
+      url = "github:Netflate/LumineCapture";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs = inputs @ {
